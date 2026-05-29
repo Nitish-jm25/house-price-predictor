@@ -93,8 +93,11 @@ This project demonstrates:
 
 ## 👨‍💻 Author
 
-Nitish Raj
+Nitish Raj J M
 
 B.Tech Artificial Intelligence and Data Science
 
 Velammal Engineering College
+
+## LINK
+https://house-price-predictor-lsf7dwrbjfmwppsbpuggse.streamlit.app/
